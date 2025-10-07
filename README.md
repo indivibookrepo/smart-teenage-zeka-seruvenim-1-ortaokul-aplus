@@ -1,0 +1,1 @@
+# smart-teenage-zeka-seruvenim-1-ortaokul-aplus
